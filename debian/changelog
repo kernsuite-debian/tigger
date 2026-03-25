@@ -1,3 +1,10 @@
+tigger (1.6.1.1-2kern3) noble; urgency=medium
+
+  [ Athanaseus Javas Ramaila ]
+  * Build for noble
+
+ -- KERN packaging <packaging@kernsuite.info>  Tue, 24 Mar 2026 23:26:43 +0200
+
 tigger (1.6.1.1-1kern2) jammy; urgency=medium
 
   [ Athanaseus Javas Ramaila ]
