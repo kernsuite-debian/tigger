@@ -1,0 +1,17 @@
+Description: ndarray.tostring() was removed in numpy 2.3; use tobytes().
+ Without this the viewer aborts drawing any FITS image.
+Author: KERN packaging <packaging@kernsuite.info>
+---
+Index: tigger/TigGUI/Images/Colormaps.py
+===================================================================
+--- tigger.orig/TigGUI/Images/Colormaps.py
++++ tigger/TigGUI/Images/Colormaps.py
+@@ -248,7 +248,7 @@ class Colormap(QObject):
+             argb = (a << 24) | (r << 16) | (g << 8) | b
+             # transpose array, as it is in column-major (C order), while QImages are in row-major order
+             dprint(5, "making qimage of size", nx, ny)
+-            self._buffer = argb.transpose().tostring()
++            self._buffer = argb.transpose().tobytes()
+             QImage.__init__(self, self._buffer, nx, ny, QImage.Format_ARGB32)
+ 
+ 

@@ -1,3 +1,13 @@
+tigger (1.6.1.1-3kern1) resolute; urgency=medium
+
+  [ Athanaseus Javas Ramaila ]
+  * Build for resolute.
+  * Install the desktop file and icon to the right place.
+  * Replace ndarray.tostring(), removed in numpy 2.3.
+  * Depend on python3-pyqt5.qwt >= 1.9.0.
+
+ -- KERN packaging <packaging@kernsuite.info>  Wed, 02 Dec 2026 07:34:18 +0200
+
 tigger (1.6.1.1-2kern3) noble; urgency=medium
 
   [ Athanaseus Javas Ramaila ]

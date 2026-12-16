@@ -10,7 +10,7 @@ Build-Depends:
  python3-setuptools,
  python3-astro-kittens,
  python3-astro-tigger-lsm,
- python3-pyqt5.qwt,
+ python3-pyqt5.qwt (>= 1.9.0),
  python3-scipy,
  python3-numpy,
  python3-astlib,
@@ -46,7 +46,7 @@ Depends:
  python3-pyqt5.qtsvg,
  python3-pyqt5.qtopengl,
  libqwt-qt5-6,
- python3-pyqt5.qwt,
+ python3-pyqt5.qwt (>= 1.9.0),
  python3-astro-tigger-lsm
 Description: FITS and MeqTrees LSM viewer, python 3 library
 
