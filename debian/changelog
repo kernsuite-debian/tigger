@@ -1,3 +1,10 @@
+tigger (1.6.1.1-2kern4) noble; urgency=medium
+
+  [ Athanaseus Javas Ramaila ]
+  * Fix install paths.
+
+ -- KERN packaging <packaging@kernsuite.info>  Thu, 17 Dec 2026 17:10:01 +0200
+
 tigger (1.6.1.1-2kern3) noble; urgency=medium
 
   [ Athanaseus Javas Ramaila ]
